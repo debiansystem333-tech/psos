@@ -18,6 +18,7 @@ _start:
   mov $0x02, %al
   mov $0x00, %ch
   mov $0x02, %cl
+  mov $0x00, %dh
   mov $0x7e00, %bx
   int $0x13
   jc disk_err
