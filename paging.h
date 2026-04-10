@@ -12,4 +12,5 @@
 typedef uint32_t page_dir_entry_t;
 typedef uint32_t page_table_entry_t;
 
+extern uint32_t page_dir[1024];
 void paging_init(void);

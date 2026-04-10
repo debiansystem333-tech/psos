@@ -2,9 +2,8 @@
 
 #include <stdint.h>
 
-static page_dir_entry_t page_dir[1024] __attribute__((aligned(4096)));
+page_dir_entry_t page_dir[1024] __attribute__((aligned(4096)));
 static page_table_entry_t page_table_0[1024] __attribute__((aligned(4096)));
-
 static void enable_paging(uint32_t pd_phys_addr) {
   __asm__ volatile (
     "mov %0, %%cr3\n\t"
@@ -28,4 +27,6 @@ void paging_init() {
   }
   page_dir[0] = ((uint32_t)page_table_0) | PAGE_PRESENT | PAGE_RW;
   enable_paging((uint32_t)page_dir);
+}
+void map_page1() {
 }

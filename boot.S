@@ -15,7 +15,7 @@ _start:
 
 
   mov $0x02, %ah
-  mov $0x02, %al
+  mov $0x04, %al
   mov $0x00, %ch
   mov $0x02, %cl
   mov $0x00, %dh
